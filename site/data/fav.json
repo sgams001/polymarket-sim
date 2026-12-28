@@ -30,5 +30,6 @@
   "min": 0.45,
   "max": 0.85
  },
- "recent": []
+ "recent": [],
+ "__smoke": true
 }
