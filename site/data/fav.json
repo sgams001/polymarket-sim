@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 207,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 208,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 206,
   "won": 117,
   "lost": 86,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-28T10:40:45Z",
+ "updatedAt": "2026-12-28T17:31:15Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1078,
+   "kickoff": "2026-12-28T18:00:00Z",
+   "home": "马里迪莫",
+   "away": "布拉加体育俱乐部",
+   "side": "A",
+   "team": "布拉加体育俱乐部",
+   "price": 0.6,
+   "odds": 1.667,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-28T17:31:11Z",
+   "note": null
+  },
   {
    "id": 1072,
    "kickoff": "2026-12-28T08:00:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 17.8571,
    "pnl": 7.8571,
    "locked_at": "2026-12-26T08:10:19Z",
-   "note": "PM结算 YES=1"
-  },
-  {
-   "id": 997,
-   "kickoff": "2026-12-22T20:45:00Z",
-   "home": "葡萄牙体育",
-   "away": "埃斯托里尔普拉亚",
-   "side": "H",
-   "team": "葡萄牙体育",
-   "price": 0.82,
-   "odds": 1.22,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 12.1951,
-   "pnl": 2.1951,
-   "locked_at": "2026-12-22T20:15:19Z",
    "note": "PM结算 YES=1"
   }
  ]
