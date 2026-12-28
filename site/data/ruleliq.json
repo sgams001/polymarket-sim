@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-28T02:37:22Z",
+ "updatedAt": "2026-12-28T14:31:25Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 88,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 89,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 88,
    "won": 65,
    "lost": 23,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 88,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 89,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 88,
   "won": 65,
   "lost": 23,
@@ -34,6 +34,24 @@
   "roi": -0.0385
  },
  "recent": [
+  {
+   "id": 1075,
+   "kickoff": "2026-12-28T15:00:00Z",
+   "home": "Farnham Town",
+   "away": "多金流浪者",
+   "league": "National League South",
+   "line": "2.5",
+   "price": 0.72,
+   "odds": 1.389,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-28T14:31:11Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.72 p3.5=0.52 diff=0.200 spread=0.02 liq=9621 lg=National League South"
+  },
   {
    "id": 1055,
    "kickoff": "2026-12-27T11:00:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=0"
-  },
-  {
-   "id": 855,
-   "kickoff": "2026-12-19T20:00:00Z",
-   "home": "巴塞罗那",
-   "away": "皇家 Sociedad",
-   "league": "La Liga",
-   "line": "2.5",
-   "price": 0.85,
-   "odds": 1.176,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 11.7647,
-   "pnl": 1.7647,
-   "locked_at": "2026-12-19T19:30:32Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=1"
   }
  ]
 }
