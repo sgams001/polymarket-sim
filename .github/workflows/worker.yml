@@ -1,0 +1,59 @@
+name: sim-worker
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      once:
+        description: "只跑一个 tick 后退出"
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: pm-sim-worker
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run simulation worker
+        env:
+          TRADE_DB: state/trade.db
+          FAV_ALL_LEAGUES: "1"
+          FAV_BOARD: http://43.139.17.37/data/fav-board.json
+          TTG4_BASE: http://43.139.17.37/ttg4
+          O25_FEED: http://43.139.17.37/data/matches.json
+          MATCHES_REPO: sgams001/polymarket-football-fixtures
+          MATCHES_BRANCH: main
+          WORKER_BUDGET_MINUTES: "330"
+          WORKER_TICK_SECONDS: "120"
+          WORKER_LOG_INTERVAL: "600"
+          PYTHONUTF8: "1"
+          PYTHONUNBUFFERED: "1"
+          GH_TOKEN: ${{ github.token }}
+          WORKER_ONCE: ${{ inputs.once }}
+        run: |
+          if [ "$WORKER_ONCE" = "true" ]; then
+            python scripts/worker.py --once --verbose --repo "$GITHUB_REPOSITORY" --branch main
+          else
+            python scripts/worker.py --budget-minutes 330 --tick-seconds 120 --repo "$GITHUB_REPOSITORY" --branch main
+          fi

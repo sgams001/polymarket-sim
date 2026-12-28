@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polymarket 模拟盘 · GitHub Actions</title>
+<meta name="description" content="Polymarket 足球模拟盘：4+ 大2.5（0.70–0.80）、规则·流动、热门 FLB。纯 GitHub Actions 运行。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">PM</span>
+      <div>
+        <h1>Polymarket 模拟盘</h1>
+        <p class="tagline">纯 GitHub Actions 运行 · 三个模型 · 仅供研究与个人记录</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="sync-state" class="sync-state" title="页面每 60 秒自动读取最新 JSON">读取中…</span>
+      <button id="refresh" type="button" class="btn">刷新</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav id="tabs" class="tabs" aria-label="模型切换">
+    <button type="button" class="tab" data-model="4plus25">
+      <span class="tab-title">4+ 大2.5</span>
+      <span class="tab-sub">买价 0.70–0.80</span>
+    </button>
+    <button type="button" class="tab" data-model="ruleliq">
+      <span class="tab-title">规则·流动</span>
+      <span class="tab-sub">大 2.5 · 流动性≥2000</span>
+    </button>
+    <button type="button" class="tab" data-model="fav">
+      <span class="tab-title">热门 FLB</span>
+      <span class="tab-sub">1X2 热门 YES · 0.45–0.85</span>
+    </button>
+  </nav>
+
+  <section class="intro" aria-live="polite">
+    <div>
+      <h2 id="model-title">加载中…</h2>
+      <p id="model-desc" class="desc"></p>
+    </div>
+    <p id="model-meta" class="meta"></p>
+  </section>
+
+  <section id="summary" class="cards" aria-label="总体统计"></section>
+
+  <section id="goal-section" class="panel" hidden>
+    <div class="panel-head">
+      <h3>分线统计</h3>
+      <span class="hint">锁价 T-30..T-24 · 单注固定金额</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>线口</th>
+            <th class="num">已结算</th>
+            <th class="num">胜 / 负</th>
+            <th class="num">胜率</th>
+            <th class="num">投入</th>
+            <th class="num">回收</th>
+            <th class="num">盈亏</th>
+            <th class="num">ROI</th>
+            <th class="num">待结算</th>
+          </tr>
+        </thead>
+        <tbody id="goal-lines"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="fav-section" class="panel" hidden>
+    <div class="panel-head">
+      <h3>分价桶统计</h3>
+      <span class="hint">隐含 = 平均入场价 · Edge = 实际胜率 − 隐含</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>入场价</th>
+            <th class="num">已结算</th>
+            <th class="num">胜 / 负</th>
+            <th class="num">隐含</th>
+            <th class="num">实际</th>
+            <th class="num">Edge</th>
+            <th class="num">投入</th>
+            <th class="num">盈亏</th>
+            <th class="num">ROI</th>
+          </tr>
+        </thead>
+        <tbody id="fav-bands"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="fav-league-section" class="panel" hidden>
+    <div class="panel-head">
+      <h3>分联赛统计</h3>
+      <span class="hint">参考板覆盖的全部联赛</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>联赛</th>
+            <th class="num">已结算</th>
+            <th class="num">胜率</th>
+            <th class="num">投入</th>
+            <th class="num">回收</th>
+            <th class="num">盈亏</th>
+            <th class="num">ROI</th>
+            <th class="num">待结算</th>
+          </tr>
+        </thead>
+        <tbody id="fav-leagues"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h3>最近模拟单</h3>
+      <span id="recent-count" class="hint"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead id="recent-head"></thead>
+        <tbody id="recent-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    模拟单在开球前 T-30 分钟自动锁价 · 状态保存在仓库 SQLite · 页面由 GitHub Pages 静态发布 · 不构成任何投注建议
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
