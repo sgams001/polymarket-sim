@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 206,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 207,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 205,
   "won": 117,
   "lost": 85,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-28T02:37:22Z",
+ "updatedAt": "2026-12-28T07:30:52Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1072,
+   "kickoff": "2026-12-28T08:00:00Z",
+   "home": "悉尼",
+   "away": "麦克阿瑟",
+   "side": "H",
+   "team": "悉尼",
+   "price": 0.52,
+   "odds": 1.923,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-28T07:30:43Z",
+   "note": null
+  },
   {
    "id": 1071,
    "kickoff": "2026-12-27T19:00:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": 2.1951,
    "locked_at": "2026-12-22T20:15:19Z",
    "note": "PM结算 YES=1"
-  },
-  {
-   "id": 992,
-   "kickoff": "2026-12-22T20:00:00Z",
-   "home": "国际米兰",
-   "away": "拉齐奥体育俱乐部",
-   "side": "H",
-   "team": "国际米兰",
-   "price": 0.55,
-   "odds": 1.818,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-22T19:30:19Z",
-   "note": "PM结算 YES=0"
   }
  ]
 }
