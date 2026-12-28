@@ -18,7 +18,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-28T01:44:03Z",
+ "updatedAt": "2026-12-28T01:49:00Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -30,6 +30,5 @@
   "min": 0.45,
   "max": 0.85
  },
- "recent": [],
- "__smoke": true
+ "recent": []
 }
