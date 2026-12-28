@@ -1,6 +1,6 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-28T14:31:25Z",
+ "updatedAt": "2026-12-28T17:01:18Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
@@ -50,7 +50,7 @@
    "locked_at": "2026-12-28T14:31:11Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.72 p3.5=0.52 diff=0.200 spread=0.02 liq=9621 lg=National League South"
+   "note": "等待赛果"
   },
   {
    "id": 1055,
