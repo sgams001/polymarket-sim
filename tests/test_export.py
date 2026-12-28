@@ -1,4 +1,4 @@
-"""导出脚本：三个模型 JSON、无变化不重写、变化后更新。"""
+"""导出脚本：四个模型 JSON、无变化不重写、变化后更新。"""
 
 import json
 import sqlite3
@@ -26,11 +26,11 @@ class ExportTest(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
 
-    def test_exports_three_models_and_skips_unchanged(self):
+    def test_exports_four_models_and_skips_unchanged(self):
         changed = export_stats.export(out_dir=self.out_dir)
-        self.assertEqual(changed, ["4plus25", "ruleliq", "fav"])
+        self.assertEqual(changed, ["4plus25", "ruleliq", "fav", "fav_dir"])
         files = sorted(p.name for p in self.out_dir.glob("*.json"))
-        self.assertEqual(files, ["4plus25.json", "fav.json", "ruleliq.json"])
+        self.assertEqual(files, ["4plus25.json", "fav.json", "fav_dir.json", "ruleliq.json"])
         first = json.loads((self.out_dir / "4plus25.json").read_text(encoding="utf-8"))
         self.assertEqual(first["total"]["bets"], 0)
         self.assertEqual(first["recent"], [])
@@ -59,6 +59,25 @@ class ExportTest(unittest.TestCase):
         self.assertAlmostEqual(data["total"]["pnl"], 3.33, places=2)
         self.assertEqual(data["recent"][0]["score"], "2-2")
         self.assertEqual(data["recent"][0]["goals"], 4)
+
+    def test_fav_dir_row_exports_independently(self):
+        export_stats.export(out_dir=self.out_dir)
+        conn = sqlite3.connect(self.db_path)
+        conn.execute(
+            "INSERT INTO sim_bets (model, token_id, match_id, kickoff, home, away, league, line,"
+            " price, odds, stake, shares, status, payout, pnl, note)"
+            " VALUES ('fav_dir','tokd','m2','2026-12-27T12:00:00Z','主队','客队','英超','H',"
+            " 0.60, 1.667, 10, 16.667, 'won', 16.667, 6.667, 'PM结算 YES=1')"
+        )
+        conn.commit()
+        conn.close()
+        changed = export_stats.export(out_dir=self.out_dir)
+        self.assertEqual(changed, ["fav_dir"])
+        data = json.loads((self.out_dir / "fav_dir.json").read_text(encoding="utf-8"))
+        self.assertEqual(data["total"]["bets"], 1)
+        self.assertEqual(data["recent"][0]["side"], "H")
+        fav = json.loads((self.out_dir / "fav.json").read_text(encoding="utf-8"))
+        self.assertEqual(fav["total"]["bets"], 0)
 
 
 if __name__ == "__main__":

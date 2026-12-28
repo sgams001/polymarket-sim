@@ -86,6 +86,20 @@ class WinnerMarketsTest(unittest.TestCase):
         self.assertIsNone(winner._side_of("Draw", "A FC", "B FC"))
 
 
+class FavDirRuleTest(unittest.TestCase):
+    def test_direction_price_boundaries(self):
+        self.assertTrue(winner.fav_dir_qualifies("H", 0.55))
+        self.assertTrue(winner.fav_dir_qualifies("H", 0.6499))
+        self.assertFalse(winner.fav_dir_qualifies("H", 0.5499))
+        self.assertFalse(winner.fav_dir_qualifies("H", 0.65))
+        self.assertFalse(winner.fav_dir_qualifies("A", 0.6499))
+        self.assertTrue(winner.fav_dir_qualifies("A", 0.65))
+        self.assertTrue(winner.fav_dir_qualifies("A", 0.85))
+        self.assertFalse(winner.fav_dir_qualifies("A", 0.8501))
+        self.assertFalse(winner.fav_dir_qualifies("D", 0.60))
+        self.assertFalse(winner.fav_dir_qualifies("H", None))
+
+
 class RefProbsTest(unittest.TestCase):
     def test_sharp_wins(self):
         ref = winner.ref_probs({"sharp": {"h": 0.5, "d": 0.25, "a": 0.25}, "avgH": 0, "avgD": 0, "avgA": 0})

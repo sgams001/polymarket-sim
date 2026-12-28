@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""单次 tick：4plus25 + ruleliq + fav，单个模型异常不影响其他模型。"""
+"""单次 tick：4plus25 + ruleliq + fav/fav_dir，单个模型异常不影响其他模型。"""
 
 import sys
 from datetime import datetime, timezone

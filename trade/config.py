@@ -40,6 +40,10 @@ FAV_LEAGUES = tuple(
 FAV_ALL_LEAGUES = env("FAV_ALL_LEAGUES", "1").lower() in ("1", "true", "yes")
 FAV_MIN = float(env("FAV_MIN", "0.45") or 0.45)
 FAV_MAX = float(env("FAV_MAX", "0.85") or 0.85)
+# fav_dir 方向筛选：主队中间价 0.55–<0.65，客队强热门 ≥0.65（仍受 FAV_MIN/FAV_MAX 约束）
+FAV_DIR_HOME_MIN = float(env("FAV_DIR_HOME_MIN", "0.55") or 0.55)
+FAV_DIR_HOME_MAX = float(env("FAV_DIR_HOME_MAX", "0.65") or 0.65)
+FAV_DIR_AWAY_MIN = float(env("FAV_DIR_AWAY_MIN", "0.65") or 0.65)
 FAV_STAKE = float(env("FAV_STAKE", str(SIM_STAKE)) or SIM_STAKE)
 # combo-kit 热门参考板（http(s) 或本地文件）
 FAV_BOARD = env("FAV_BOARD", "http://43.139.17.37/data/fav-board.json")

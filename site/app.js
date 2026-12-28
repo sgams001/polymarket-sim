@@ -16,6 +16,11 @@
       kind: "fav",
       title: "热门 FLB · 1X2 热门 YES",
       desc: "热门端买价 0.45–0.85 · 全联赛参考板 · 开球前 T-30..T-24 锁价 · 持有到结算 · PM 结算优先，feed 兜底"
+    },
+    "fav_dir": {
+      kind: "fav",
+      title: "热门 FLB · 方向优选",
+      desc: "主队热门买价 0.55–<0.65 · 客队强热门买价 ≥0.65（且 ≤0.85） · 全联赛参考板 · 开球前 T-30..T-24 锁价 · 持有到结算 · PM 结算优先，feed 兜底"
     }
   };
 
@@ -245,8 +250,10 @@
     $("model-title").textContent = cfg.title;
     $("model-desc").textContent = cfg.desc;
     var extra = "";
-    if (model === "fav" && data.filters) {
-      extra = " · 区间 " + data.filters.min + "–" + data.filters.max;
+    if (cfg.kind === "fav" && data.filters) {
+      extra = model === "fav_dir"
+        ? " · 主 0.55–<0.65 / 客 ≥0.65"
+        : " · 区间 " + data.filters.min + "–" + data.filters.max;
     }
     $("model-meta").textContent =
       "单注 " + data.stake + " USDC · 锁价 T-" + data.lockMinutes + " 分钟" + extra +

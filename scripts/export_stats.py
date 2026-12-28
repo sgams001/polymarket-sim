@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""导出三个模型的统计 JSON 到 site/data/，内容未变时不重写文件。"""
+"""导出四个模型的统计 JSON 到 site/data/，内容未变时不重写文件。"""
 
 import json
 import os
@@ -38,6 +38,7 @@ def collect():
         "4plus25": sim.stats("4plus25", recent_limit=20),
         "ruleliq": sim.stats("ruleliq", recent_limit=20),
         "fav": winner.stats("fav", recent_limit=25),
+        "fav_dir": winner.stats("fav_dir", recent_limit=25),
     }
 
 

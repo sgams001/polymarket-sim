@@ -53,7 +53,7 @@ def _hash(path):
 def _state_fingerprint():
     db = Path(config.DB_PATH) if Path(config.DB_PATH).is_absolute() else ROOT / config.DB_PATH
     parts = [_hash(db), _hash(refresh_matches.MATCHES)]
-    for name in ("4plus25", "ruleliq", "fav"):
+    for name in ("4plus25", "ruleliq", "fav", "fav_dir"):
         parts.append(_hash(export_stats.SITE_DATA / f"{name}.json"))
     return tuple(parts)
 

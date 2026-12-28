@@ -7,6 +7,8 @@
 - 参考板内（竞彩 ∪ 欧洲、区间内）且 PM 价格落在区间内即模拟买入。
 - FAV_ALL_LEAGUES=1 时不按 FAV_LEAGUES 过滤，但必须命中参考板；
   参考板不可用时仍回退 FAV_LEAGUES。
+- fav_dir 为独立对照分支：同一热门信号内，主队热门仅买 0.55–<0.65，
+  客队热门仅买 ≥0.65；原有 fav 分支保持不变。
 
 锁价口径与 sim.py 一致（开球前 T-30..T-24）；赛果取 43.139 推荐台 feed 的完场比分。
 参考线（平博去水）仅供脚本诊断，不参与锁单。
@@ -33,10 +35,25 @@ import match_ttg4  # noqa: E402
 import update as site_update  # noqa: E402
 
 CST = timezone(timedelta(hours=8))
-MODELS = ("fav",)
+MODELS = ("fav", "fav_dir")
 LOCK_EARLY = sim.LOCK_EARLY
 LOCK_LATE = sim.LOCK_LATE
 BAND_WIDTH = 0.05
+
+
+def fav_dir_qualifies(side, price):
+    """主队热门 0.55–<0.65；客队热门 ≥0.65；两者仍需在 FAV_MIN..FAV_MAX 内。"""
+    try:
+        value = float(price)
+    except (TypeError, ValueError):
+        return False
+    if not config.FAV_MIN <= value <= config.FAV_MAX:
+        return False
+    if side == "H":
+        return config.FAV_DIR_HOME_MIN <= value < config.FAV_DIR_HOME_MAX
+    if side == "A":
+        return value >= config.FAV_DIR_AWAY_MIN
+    return False
 
 DRAW_RE = re.compile(r"^\s*(draw|tie|平局)\s*$", re.I)
 WIN_Q = re.compile(r"\bwill\s+(.+?)\s+win\b", re.I)
@@ -298,7 +315,11 @@ def lock_due(now=None):
             }
             conn = sim._db()
             try:
-                added += sim._insert(conn, now, "fav", item, market, fav_side, fixture)
+                models = ["fav"]
+                if fav_dir_qualifies(fav_side, fav_price):
+                    models.append("fav_dir")
+                for model in models:
+                    added += sim._insert(conn, now, model, item, market, fav_side, fixture)
                 conn.commit()
             finally:
                 conn.close()
@@ -349,7 +370,7 @@ def settle_due(now=None):
     settled = 0
     try:
         pending = conn.execute(
-            "SELECT * FROM sim_bets WHERE model='fav' AND status='pending'"
+            "SELECT * FROM sim_bets WHERE model IN ('fav','fav_dir') AND status='pending'"
             " AND julianday(kickoff) < julianday(?) - ?",
             (now_iso(now), SETTLE_AFTER / 1440.0),
         ).fetchall()

@@ -27,9 +27,11 @@ class FakeConn:
     def __init__(self, rows):
         self.rows = rows
         self.updates = []
+        self.selects = []
 
     def execute(self, sql, params=()):
         if sql.lstrip().startswith("SELECT"):
+            self.selects.append(sql)
             return FakeCursor(self.rows)
         self.updates.append((sql, params))
         return FakeCursor()
@@ -118,6 +120,17 @@ class SettleDueTest(unittest.TestCase):
         _, params = updates[0]
         self.assertEqual(params[:2], ("won", 20.0))
         self.assertIn("赛果 2-1", params[5])
+
+    def test_fav_dir_pending_is_selected_and_settled(self):
+        conn = FakeConn([dict(pending_row(), model="fav_dir")])
+        with patch.object(winner.sim, "_db", return_value=conn), \
+                patch.object(winner, "feed_rows", return_value=[]), \
+                patch.object(winner, "_pm_market", return_value=market("Will Arsenal FC win?")):
+            settled = winner.settle_due(now=NOW)
+        self.assertEqual(settled, 1)
+        self.assertIn("'fav','fav_dir'", conn.selects[0])
+        _, params = conn.updates[0]
+        self.assertEqual(params[:2], ("won", 20.0))
 
 
 if __name__ == "__main__":

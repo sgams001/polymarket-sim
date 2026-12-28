@@ -1,0 +1,34 @@
+{
+ "bands": [],
+ "leagues": [],
+ "total": {
+  "bets": 0,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 0,
+  "won": 0,
+  "lost": 0,
+  "void": 0,
+  "win_rate": null,
+  "staked": 0,
+  "returned": 0,
+  "pnl": 0,
+  "roi": null
+ },
+ "model": "fav_dir",
+ "stake": 10.0,
+ "lockMinutes": 30,
+ "updatedAt": "2026-12-28T07:04:34Z",
+ "filters": {
+  "leagues": [
+   "Premier League",
+   "La Liga",
+   "Serie A",
+   "Ligue 1"
+  ],
+  "allLeagues": true,
+  "min": 0.45,
+  "max": 0.85
+ },
+ "recent": []
+}
