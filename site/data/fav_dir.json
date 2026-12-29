@@ -2,9 +2,9 @@
  "bands": [],
  "leagues": [],
  "total": {
-  "bets": 1,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 2,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 0,
   "won": 0,
   "lost": 0,
@@ -18,7 +18,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T19:16:21Z",
+ "updatedAt": "2026-12-29T20:16:04Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -31,6 +31,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1115,
+   "kickoff": "2026-12-29T20:45:00Z",
+   "home": "里斯本本菲卡体育俱乐部",
+   "away": "葡萄牙体育",
+   "side": "H",
+   "team": "里斯本本菲卡体育俱乐部",
+   "price": 0.59,
+   "odds": 1.695,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-29T20:15:59Z",
+   "note": null
+  },
   {
    "id": 1089,
    "kickoff": "2026-12-29T19:45:00Z",

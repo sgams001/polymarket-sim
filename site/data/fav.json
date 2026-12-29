@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 217,
-  "pending": 9,
-  "pending_stake": 90.0,
+  "bets": 218,
+  "pending": 10,
+  "pending_stake": 100.0,
   "settled": 208,
   "won": 118,
   "lost": 86,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T20:02:04Z",
+ "updatedAt": "2026-12-29T20:16:04Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1114,
+   "kickoff": "2026-12-29T20:45:00Z",
+   "home": "里斯本本菲卡体育俱乐部",
+   "away": "葡萄牙体育",
+   "side": "H",
+   "team": "里斯本本菲卡体育俱乐部",
+   "price": 0.59,
+   "odds": 1.695,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-29T20:15:59Z",
+   "note": null
+  },
   {
    "id": 1111,
    "kickoff": "2026-12-29T20:15:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 0.0,
    "pnl": -10.0,
    "locked_at": "2026-12-26T17:00:20Z",
-   "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1028,
-   "kickoff": "2026-12-26T15:00:00Z",
-   "home": "女王公园巡游者",
-   "away": "布里斯托城",
-   "side": "H",
-   "team": "女王公园巡游者",
-   "price": 0.6,
-   "odds": 1.667,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-26T14:30:18Z",
    "note": "PM结算 YES=0"
   }
  ]
