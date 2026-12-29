@@ -2,9 +2,9 @@
  "bands": [],
  "leagues": [],
  "total": {
-  "bets": 0,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 1,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 0,
   "won": 0,
   "lost": 0,
@@ -18,7 +18,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-28T07:04:34Z",
+ "updatedAt": "2026-12-29T19:16:21Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -30,5 +30,22 @@
   "min": 0.45,
   "max": 0.85
  },
- "recent": []
+ "recent": [
+  {
+   "id": 1089,
+   "kickoff": "2026-12-29T19:45:00Z",
+   "home": "诺维奇城",
+   "away": "查尔顿竞技",
+   "side": "H",
+   "team": "诺维奇城",
+   "price": 0.64,
+   "odds": 1.562,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-29T19:15:59Z",
+   "note": null
+  }
+ ]
 }
