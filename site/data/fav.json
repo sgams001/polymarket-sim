@@ -14,15 +14,15 @@
   },
   {
    "band": "0.50–0.55",
-   "implied": 0.5219,
-   "actual": 0.3784,
-   "edge": -0.1435,
-   "settled": 37,
+   "implied": 0.5224,
+   "actual": 0.3684,
+   "edge": -0.154,
+   "settled": 38,
    "won": 14,
-   "lost": 23,
-   "staked": 370.0,
-   "pnl": -101.4,
-   "roi": -0.274
+   "lost": 24,
+   "staked": 380.0,
+   "pnl": -111.4,
+   "roi": -0.2932
   },
   {
    "band": "0.55–0.60",
@@ -235,18 +235,18 @@
   },
   {
    "league": "EFL Championship",
-   "bets": 14,
+   "bets": 15,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 14,
+   "settled": 15,
    "won": 7,
-   "lost": 7,
+   "lost": 8,
    "void": 0,
-   "win_rate": 0.5,
-   "staked": 140.0,
+   "win_rate": 0.4667,
+   "staked": 150.0,
    "returned": 122.18,
-   "pnl": -17.82,
-   "roi": -0.1273
+   "pnl": -27.82,
+   "roi": -0.1854
   },
   {
    "league": "EFL Cup",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 218,
-  "pending": 10,
-  "pending_stake": 100.0,
-  "settled": 208,
+  "pending": 9,
+  "pending_stake": 90.0,
+  "settled": 209,
   "won": 118,
-  "lost": 86,
+  "lost": 87,
   "void": 4,
-  "win_rate": 0.5784,
-  "staked": 2080.0,
+  "win_rate": 0.5756,
+  "staked": 2090.0,
   "returned": 2034.98,
-  "pnl": -45.02,
-  "roi": -0.0216
+  "pnl": -55.02,
+  "roi": -0.0263
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T20:16:04Z",
+ "updatedAt": "2026-12-29T20:42:03Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -853,11 +853,11 @@
    "price": 0.54,
    "odds": 1.852,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "lost",
+   "payout": 0.0,
+   "pnl": -10.0,
    "locked_at": "2026-12-29T17:31:59Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=0"
   },
   {
    "id": 1078,
