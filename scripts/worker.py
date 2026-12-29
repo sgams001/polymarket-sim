@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GitHub Actions 长驻模拟 worker：内部约 2 分钟一个 tick，状态变化才提交。"""
+"""GitHub Actions 长驻模拟 worker：内部约 2 分钟一个 tick，状态变化才提交，页面数据变化时派发 Pages 部署。"""
 
 import argparse
 import hashlib
@@ -72,11 +72,12 @@ def _git(*args, check=True, timeout=120):
 
 
 def sync(branch="main"):
-    """提交状态/页面数据并在必要时推送；无变化返回 False。"""
+    """提交状态/页面数据并在必要时推送；返回本次提交的路径列表。"""
     _git("add", "--", *SYNC_PATHS)
     staged = _git("diff", "--cached", "--quiet", check=False)
     if staged.returncode == 0:
-        return False
+        return []
+    paths = [line for line in _git("diff", "--cached", "--name-only").stdout.splitlines() if line]
     message = "sim: update state"
     _git(
         "-c", f"user.name={BOT_NAME}",
@@ -87,7 +88,7 @@ def sync(branch="main"):
     for attempt in range(3):
         push = _git("push", "origin", f"HEAD:{branch}", check=False, timeout=120)
         if push.returncode == 0:
-            return True
+            return paths
         last = push.stderr.strip() or push.stdout.strip()
         pull = _git("pull", "--rebase", "--autostash", "origin", branch, check=False, timeout=120)
         if pull.returncode != 0:
@@ -98,9 +99,9 @@ def sync(branch="main"):
     raise RuntimeError(f"git push failed: {last}")
 
 
-def dispatch_next(repo, branch="main", workflow="worker.yml", token=""):
+def dispatch_workflow(repo, branch="main", workflow="worker.yml", token=""):
     if not repo or not token:
-        raise RuntimeError("missing repo/token for self-dispatch")
+        raise RuntimeError("missing repo/token for workflow dispatch")
     url = f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/dispatches"
     data = json.dumps({"ref": branch}).encode("utf-8")
     req = urllib.request.Request(
@@ -118,8 +119,8 @@ def dispatch_next(repo, branch="main", workflow="worker.yml", token=""):
         resp.read()
 
 
-def run_cycle(now=None, log=None, do_sync=True, branch="main", refresh_interval=1800, last_refresh=None):
-    """执行一次刷新+三个模型 tick+导出+按需同步，返回 (stats_changed, refreshed, result)。"""
+def run_cycle(now=None, log=None, do_sync=True, branch="main", refresh_interval=1800, last_refresh=None, repo="", token=""):
+    """执行一次刷新+模型 tick+导出+按需同步+Pages 派发，返回 (stats_changed, refreshed, result, last_refresh)。"""
     log = log or RateLimitedLog()
     now = now or datetime.now(timezone.utc)
     mono = time.monotonic()
@@ -138,9 +139,17 @@ def run_cycle(now=None, log=None, do_sync=True, branch="main", refresh_interval=
     after = _state_fingerprint()
     if do_sync and (changed or refreshed or before != after):
         try:
-            sync(branch)
+            paths = sync(branch)
         except Exception as exc:  # noqa: BLE001
             log.error("sync", f"[worker] sync: {exc}")
+        else:
+            if any(path.startswith("site/data/") for path in paths):
+                try:
+                    if not repo or not token:
+                        raise RuntimeError("missing repo/token for pages dispatch")
+                    dispatch_workflow(repo, branch, "pages.yml", token)
+                except Exception as exc:  # noqa: BLE001
+                    log.error("pages", f"[worker] pages dispatch: {exc}")
     return changed, refreshed, result, last_refresh_val
 
 
@@ -167,6 +176,8 @@ def main(argv=None):
             do_sync=not args.no_sync,
             branch=args.branch,
             refresh_interval=refresh_interval,
+            repo=args.repo,
+            token=token,
         )
         if any("error" in value for value in result.values()):
             return 1
@@ -203,13 +214,15 @@ def main(argv=None):
             branch=args.branch,
             refresh_interval=refresh_interval,
             last_refresh=last_refresh,
+            repo=args.repo,
+            token=token,
         )
         tick_count += 1
         next_tick = max(time.monotonic() + 1.0, next_tick + max(1.0, args.tick_seconds))
 
     if not stop.is_set() and not args.no_dispatch:
         try:
-            dispatch_next(args.repo, args.branch, args.workflow, token)
+            dispatch_workflow(args.repo, args.branch, args.workflow, token)
         except Exception as exc:  # noqa: BLE001
             log.error("dispatch", f"[worker] self-dispatch: {exc}")
     if args.verbose:

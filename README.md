@@ -15,7 +15,7 @@
 - `state/trade.db`：四个模型共用的 SQLite 状态，已提交到仓库，作为唯一持久化状态。
 - `site/`：GitHub Pages 静态前端，读取 `site/data/<model>.json`。
 - `site/data/`：worker 导出的四份统计 JSON。
-- `scripts/worker.py`：长驻 worker，内部每 120 秒 tick；状态变化才 commit/push；临近预算结束时通过 GitHub API 自派发下一个 worker。
+- `scripts/worker.py`：长驻 worker，内部每 120 秒 tick；状态变化才 commit/push，若提交包含 `site/data/` 则主动派发 `pages.yml` 部署（Actions 用 `GITHUB_TOKEN` 的推送不会触发其他 push workflow）；临近预算结束时通过 GitHub API 自派发下一个 worker。
 - `scripts/sim_tick_github.py`：单次 tick（`4plus25` + `ruleliq` + `fav`/`fav_dir`）。
 - `scripts/export_stats.py`：导出统计 JSON，内容未变不重写。
 - `scripts/refresh_matches.py`：从赛程站仓库刷新 `data/matches.json`，失败保留旧文件。
