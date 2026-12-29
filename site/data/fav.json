@@ -5,12 +5,12 @@
    "implied": 0.4804,
    "actual": 0.5208,
    "edge": 0.0404,
-   "settled": 48,
+   "settled": 49,
    "won": 25,
    "lost": 23,
-   "staked": 480.0,
+   "staked": 490.0,
    "pnl": 39.9,
-   "roi": 0.0831
+   "roi": 0.0814
   },
   {
    "band": "0.50–0.55",
@@ -400,18 +400,18 @@
   },
   {
    "league": "Liga Portugal 2",
-   "bets": 1,
+   "bets": 2,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 1,
+   "settled": 2,
    "won": 0,
    "lost": 1,
-   "void": 0,
+   "void": 1,
    "win_rate": 0.0,
-   "staked": 10.0,
-   "returned": 0.0,
+   "staked": 20.0,
+   "returned": 10.0,
    "pnl": -10.0,
-   "roi": -1.0
+   "roi": -0.5
   },
   {
    "league": "Ligue 1",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 209,
-  "pending": 2,
-  "pending_stake": 20.0,
-  "settled": 207,
+  "pending": 1,
+  "pending_stake": 10.0,
+  "settled": 208,
   "won": 118,
   "lost": 86,
-  "void": 3,
+  "void": 4,
   "win_rate": 0.5784,
-  "staked": 2070.0,
-  "returned": 2024.98,
+  "staked": 2080.0,
+  "returned": 2034.98,
   "pnl": -45.02,
-  "roi": -0.0217
+  "roi": -0.0216
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T17:32:06Z",
+ "updatedAt": "2026-12-29T18:20:04Z",
  "filters": {
   "leagues": [
    "Premier League",
