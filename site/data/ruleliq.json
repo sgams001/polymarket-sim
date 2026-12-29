@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-28T17:41:14Z",
+ "updatedAt": "2026-12-29T19:32:09Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 89,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 90,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 89,
    "won": 65,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 89,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 90,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 89,
   "won": 65,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0493
  },
  "recent": [
+  {
+   "id": 1108,
+   "kickoff": "2026-12-29T20:00:00Z",
+   "home": "伯明翰城",
+   "away": "卡迪夫城",
+   "league": "EFL Championship",
+   "line": "2.5",
+   "price": 0.71,
+   "odds": 1.408,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-29T19:31:59Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.71 p3.5=0.50 diff=0.210 spread=0.01 liq=71740 lg=EFL Championship"
+  },
   {
    "id": 1075,
    "kickoff": "2026-12-28T15:00:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=1"
-  },
-  {
-   "id": 860,
-   "kickoff": "2026-12-20T08:00:00Z",
-   "home": "阿德莱德联",
-   "away": "纽卡斯尔联喷气机",
-   "league": "Australian A-League",
-   "line": "2.5",
-   "price": 0.73,
-   "odds": 1.37,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-20T07:30:13Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=0"
   }
  ]
 }
