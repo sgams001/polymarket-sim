@@ -26,15 +26,15 @@
   },
   {
    "band": "0.55–0.60",
-   "implied": 0.5763,
-   "actual": 0.5854,
-   "edge": 0.0091,
-   "settled": 43,
-   "won": 24,
+   "implied": 0.5767,
+   "actual": 0.5952,
+   "edge": 0.0185,
+   "settled": 44,
+   "won": 25,
    "lost": 17,
-   "staked": 430.0,
-   "pnl": 9.01,
-   "roi": 0.021
+   "staked": 440.0,
+   "pnl": 15.96,
+   "roi": 0.0363
   },
   {
    "band": "0.60–0.65",
@@ -520,18 +520,18 @@
   },
   {
    "league": "Primeira Liga",
-   "bets": 7,
+   "bets": 8,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 7,
-   "won": 5,
+   "settled": 8,
+   "won": 6,
    "lost": 2,
    "void": 0,
-   "win_rate": 0.7143,
-   "staked": 70.0,
-   "returned": 77.67,
-   "pnl": 7.67,
-   "roi": 0.1096
+   "win_rate": 0.75,
+   "staked": 80.0,
+   "returned": 94.62,
+   "pnl": 14.62,
+   "roi": 0.1828
   },
   {
    "league": "Prva Liga",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 218,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 217,
-  "won": 122,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 218,
+  "won": 123,
   "lost": 91,
   "void": 4,
-  "win_rate": 0.5728,
-  "staked": 2170.0,
-  "returned": 2101.55,
-  "pnl": -68.45,
-  "roi": -0.0315
+  "win_rate": 0.5748,
+  "staked": 2180.0,
+  "returned": 2118.5,
+  "pnl": -61.5,
+  "roi": -0.0282
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T22:46:16Z",
+ "updatedAt": "2026-12-29T23:46:17Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -709,11 +709,11 @@
    "price": 0.59,
    "odds": 1.695,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 16.9492,
+   "pnl": 6.9492,
    "locked_at": "2026-12-29T20:15:59Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=1"
   },
   {
    "id": 1111,
