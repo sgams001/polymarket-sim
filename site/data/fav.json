@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 208,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 209,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 207,
   "won": 118,
   "lost": 86,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-28T20:41:49Z",
+ "updatedAt": "2026-12-29T17:32:06Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1081,
+   "kickoff": "2026-12-29T18:00:00Z",
+   "home": "雷克瑟姆",
+   "away": "布莱克本",
+   "side": "H",
+   "team": "雷克瑟姆",
+   "price": 0.54,
+   "odds": 1.852,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-29T17:31:59Z",
+   "note": null
+  },
   {
    "id": 1078,
    "kickoff": "2026-12-28T18:00:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": -10.0,
    "locked_at": "2026-12-26T12:00:17Z",
    "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1011,
-   "kickoff": "2026-12-26T08:40:00Z",
-   "home": "西悉尼流浪者",
-   "away": "纽卡斯尔联喷气机",
-   "side": "H",
-   "team": "西悉尼流浪者",
-   "price": 0.56,
-   "odds": 1.786,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 17.8571,
-   "pnl": 7.8571,
-   "locked_at": "2026-12-26T08:10:19Z",
-   "note": "PM结算 YES=1"
   }
  ]
 }
