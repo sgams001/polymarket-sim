@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-29T22:02:01Z",
+ "updatedAt": "2026-12-30T19:15:11Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 90,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 91,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 90,
    "won": 66,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 90,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 91,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 90,
   "won": 66,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0443
  },
  "recent": [
+  {
+   "id": 1138,
+   "kickoff": "2026-12-30T19:45:00Z",
+   "home": "邓迪联队",
+   "away": "凯尔特人",
+   "league": "Scottish Premiership",
+   "line": "2.5",
+   "price": 0.71,
+   "odds": 1.408,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T19:15:02Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.71 p3.5=0.50 diff=0.210 spread=0.01 liq=27241 lg=Scottish Premiership"
+  },
   {
    "id": 1108,
    "kickoff": "2026-12-29T20:00:00Z",
@@ -371,24 +389,6 @@
    "status": "won",
    "payout": 12.5,
    "pnl": 2.5,
-   "locked_at": "2026-12-20T11:30:27Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=1"
-  },
-  {
-   "id": 873,
-   "kickoff": "2026-12-20T12:00:00Z",
-   "home": "曼城女子",
-   "away": "埃弗顿",
-   "league": "Women's Super League",
-   "line": "2.5",
-   "price": 0.74,
-   "odds": 1.351,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 13.5135,
-   "pnl": 3.5135,
    "locked_at": "2026-12-20T11:30:27Z",
    "score": null,
    "goals": null,

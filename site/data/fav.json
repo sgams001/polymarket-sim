@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 224,
-  "pending": 5,
-  "pending_stake": 50.0,
+  "bets": 227,
+  "pending": 8,
+  "pending_stake": 80.0,
   "settled": 219,
   "won": 123,
   "lost": 92,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T19:01:10Z",
+ "updatedAt": "2026-12-30T19:15:11Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,54 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1142,
+   "kickoff": "2026-12-30T19:45:00Z",
+   "home": "希伯尼安",
+   "away": "圣米伦",
+   "side": "H",
+   "team": "希伯尼安",
+   "price": 0.55,
+   "odds": 1.818,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T19:15:02Z",
+   "note": null
+  },
+  {
+   "id": 1141,
+   "kickoff": "2026-12-30T19:45:00Z",
+   "home": "圣约翰斯通",
+   "away": "哈茨",
+   "side": "A",
+   "team": "哈茨",
+   "price": 0.59,
+   "odds": 1.695,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T19:15:02Z",
+   "note": null
+  },
+  {
+   "id": 1139,
+   "kickoff": "2026-12-30T19:45:00Z",
+   "home": "邓迪联队",
+   "away": "凯尔特人",
+   "side": "A",
+   "team": "凯尔特人",
+   "price": 0.66,
+   "odds": 1.515,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T19:15:02Z",
+   "note": null
+  },
   {
    "id": 1129,
    "kickoff": "2026-12-30T19:30:00Z",
@@ -1050,54 +1098,6 @@
    "pnl": 10.4082,
    "locked_at": "2026-12-27T15:00:08Z",
    "note": "赛果 4-0，主胜"
-  },
-  {
-   "id": 1061,
-   "kickoff": "2026-12-27T14:00:00Z",
-   "home": "克雷莫纳体育俱乐部",
-   "away": "阿斯科利",
-   "side": "H",
-   "team": "克雷莫纳体育俱乐部",
-   "price": 0.52,
-   "odds": 1.923,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-27T13:30:18Z",
-   "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1060,
-   "kickoff": "2026-12-27T14:00:00Z",
-   "home": "曼托瓦1911",
-   "away": "帕多瓦",
-   "side": "H",
-   "team": "曼托瓦1911",
-   "price": 0.68,
-   "odds": 1.471,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 14.7059,
-   "pnl": 4.7059,
-   "locked_at": "2026-12-27T13:30:18Z",
-   "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1059,
-   "kickoff": "2026-12-27T14:00:00Z",
-   "home": "考文垂城",
-   "away": "切尔西",
-   "side": "A",
-   "team": "切尔西",
-   "price": 0.61,
-   "odds": 1.639,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 16.3934,
-   "pnl": 6.3934,
-   "locked_at": "2026-12-27T13:30:18Z",
-   "note": "PM结算 YES=1"
   }
  ]
 }
