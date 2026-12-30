@@ -1,37 +1,37 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-30T19:15:11Z",
+ "updatedAt": "2026-12-30T21:45:17Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
    "bets": 91,
-   "pending": 1,
-   "pending_stake": 10.0,
-   "settled": 90,
-   "won": 66,
+   "pending": 0,
+   "pending_stake": 0,
+   "settled": 91,
+   "won": 67,
    "lost": 24,
    "void": 0,
-   "win_rate": 0.7333,
-   "staked": 900.0,
-   "returned": 860.17,
-   "pnl": -39.83,
-   "roi": -0.0443
+   "win_rate": 0.7363,
+   "staked": 910.0,
+   "returned": 874.25,
+   "pnl": -35.75,
+   "roi": -0.0393
   }
  },
  "total": {
   "bets": 91,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 90,
-  "won": 66,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 91,
+  "won": 67,
   "lost": 24,
   "void": 0,
-  "win_rate": 0.7333,
-  "staked": 900.0,
-  "returned": 860.17,
-  "pnl": -39.83,
-  "roi": -0.0443
+  "win_rate": 0.7363,
+  "staked": 910.0,
+  "returned": 874.25,
+  "pnl": -35.75,
+  "roi": -0.0393
  },
  "recent": [
   {
@@ -44,13 +44,13 @@
    "price": 0.71,
    "odds": 1.408,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 14.0845,
+   "pnl": 4.0845,
    "locked_at": "2026-12-30T19:15:02Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.71 p3.5=0.50 diff=0.210 spread=0.01 liq=27241 lg=Scottish Premiership"
+   "note": "PM结算 Over=1"
   },
   {
    "id": 1108,

@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T21:31:17Z",
+ "updatedAt": "2026-12-30T21:45:17Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -729,7 +729,7 @@
    "payout": null,
    "pnl": null,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": null
+   "note": "等待赛果"
   },
   {
    "id": 1141,
@@ -745,7 +745,7 @@
    "payout": null,
    "pnl": null,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": null
+   "note": "等待赛果"
   },
   {
    "id": 1139,
@@ -761,7 +761,7 @@
    "payout": null,
    "pnl": null,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": null
+   "note": "等待赛果"
   },
   {
    "id": 1129,
