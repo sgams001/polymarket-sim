@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 218,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 219,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 218,
   "won": 123,
   "lost": 91,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-29T23:46:17Z",
+ "updatedAt": "2026-12-30T08:10:32Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1120,
+   "kickoff": "2026-12-30T08:40:00Z",
+   "home": "布里斯班狮吼",
+   "away": "珀斯光荣",
+   "side": "H",
+   "team": "布里斯班狮吼",
+   "price": 0.48,
+   "odds": 2.083,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T08:10:23Z",
+   "note": null
+  },
   {
    "id": 1114,
    "kickoff": "2026-12-29T20:45:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": 2.987,
    "locked_at": "2026-12-26T17:15:07Z",
    "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1042,
-   "kickoff": "2026-12-26T17:30:00Z",
-   "home": "赫尔城",
-   "away": "利物浦",
-   "side": "A",
-   "team": "利物浦",
-   "price": 0.6,
-   "odds": 1.667,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-26T17:00:20Z",
-   "note": "PM结算 YES=0"
   }
  ]
 }
