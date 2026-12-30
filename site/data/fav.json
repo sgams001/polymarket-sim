@@ -26,15 +26,15 @@
   },
   {
    "band": "0.55–0.60",
-   "implied": 0.5763,
-   "actual": 0.6047,
-   "edge": 0.0284,
-   "settled": 45,
-   "won": 26,
-   "lost": 17,
-   "staked": 450.0,
-   "pnl": 23.82,
-   "roi": 0.0529
+   "implied": 0.576,
+   "actual": 0.6,
+   "edge": 0.024,
+   "settled": 47,
+   "won": 27,
+   "lost": 18,
+   "staked": 470.0,
+   "pnl": 22.0,
+   "roi": 0.0468
   },
   {
    "band": "0.60–0.65",
@@ -50,15 +50,15 @@
   },
   {
    "band": "0.65–0.70",
-   "implied": 0.67,
-   "actual": 0.5938,
-   "edge": -0.0762,
-   "settled": 32,
-   "won": 19,
+   "implied": 0.6697,
+   "actual": 0.6061,
+   "edge": -0.0636,
+   "settled": 33,
+   "won": 20,
    "lost": 13,
-   "staked": 320.0,
-   "pnl": -35.37,
-   "roi": -0.1105
+   "staked": 330.0,
+   "pnl": -30.22,
+   "roi": -0.0916
   },
   {
    "band": "0.70–0.75",
@@ -565,18 +565,18 @@
   },
   {
    "league": "Scottish Premiership",
-   "bets": 8,
+   "bets": 11,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 8,
-   "won": 6,
-   "lost": 2,
+   "settled": 11,
+   "won": 8,
+   "lost": 3,
    "void": 0,
-   "win_rate": 0.75,
-   "staked": 80.0,
-   "returned": 98.42,
-   "pnl": 18.42,
-   "roi": 0.2303
+   "win_rate": 0.7273,
+   "staked": 110.0,
+   "returned": 131.75,
+   "pnl": 21.75,
+   "roi": 0.1978
   },
   {
    "league": "Serie A",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 228,
-  "pending": 4,
-  "pending_stake": 40.0,
-  "settled": 224,
-  "won": 128,
-  "lost": 92,
+  "pending": 1,
+  "pending_stake": 10.0,
+  "settled": 227,
+  "won": 130,
+  "lost": 93,
   "void": 4,
-  "win_rate": 0.5818,
-  "staked": 2240.0,
-  "returned": 2207.06,
-  "pnl": -32.94,
-  "roi": -0.0147
+  "win_rate": 0.583,
+  "staked": 2270.0,
+  "returned": 2240.4,
+  "pnl": -29.6,
+  "roi": -0.013
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T22:15:16Z",
+ "updatedAt": "2026-12-30T22:25:17Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -725,11 +725,11 @@
    "price": 0.55,
    "odds": 1.818,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 18.1818,
+   "pnl": 8.1818,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=1"
   },
   {
    "id": 1141,
@@ -741,11 +741,11 @@
    "price": 0.59,
    "odds": 1.695,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "lost",
+   "payout": 0.0,
+   "pnl": -10.0,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=0"
   },
   {
    "id": 1139,
@@ -757,11 +757,11 @@
    "price": 0.66,
    "odds": 1.515,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 15.1515,
+   "pnl": 5.1515,
    "locked_at": "2026-12-30T19:15:02Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=1"
   },
   {
    "id": 1129,
