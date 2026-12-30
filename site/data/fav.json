@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 219,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 220,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 219,
   "won": 123,
   "lost": 92,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T11:20:42Z",
+ "updatedAt": "2026-12-30T18:01:08Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1123,
+   "kickoff": "2026-12-30T18:30:00Z",
+   "home": "特拉维夫马加比",
+   "away": "贝尔谢巴工人",
+   "side": "H",
+   "team": "特拉维夫马加比",
+   "price": 0.53,
+   "odds": 1.887,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-30T18:01:02Z",
+   "note": null
+  },
   {
    "id": 1120,
    "kickoff": "2026-12-30T08:40:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 20.0,
    "pnl": 10.0,
    "locked_at": "2026-12-26T19:30:18Z",
-   "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1045,
-   "kickoff": "2026-12-26T17:45:00Z",
-   "home": "基尔马诺克",
-   "away": "流浪者",
-   "side": "A",
-   "team": "流浪者",
-   "price": 0.77,
-   "odds": 1.299,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 12.987,
-   "pnl": 2.987,
-   "locked_at": "2026-12-26T17:15:07Z",
    "note": "PM结算 YES=1"
   }
  ]
