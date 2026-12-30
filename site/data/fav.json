@@ -3,14 +3,14 @@
   {
    "band": "0.45–0.50",
    "implied": 0.4808,
-   "actual": 0.5102,
-   "edge": 0.0294,
-   "settled": 50,
+   "actual": 0.5,
+   "edge": 0.0192,
+   "settled": 51,
    "won": 25,
-   "lost": 24,
-   "staked": 500.0,
-   "pnl": 29.9,
-   "roi": 0.0598
+   "lost": 25,
+   "staked": 510.0,
+   "pnl": 19.9,
+   "roi": 0.039
   },
   {
    "band": "0.50–0.55",
@@ -100,18 +100,18 @@
  "leagues": [
   {
    "league": "Australian A-League",
-   "bets": 7,
+   "bets": 8,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 7,
+   "settled": 8,
    "won": 4,
-   "lost": 3,
+   "lost": 4,
    "void": 0,
-   "win_rate": 0.5714,
-   "staked": 70.0,
+   "win_rate": 0.5,
+   "staked": 80.0,
    "returned": 69.52,
-   "pnl": -0.48,
-   "roi": -0.0068
+   "pnl": -10.48,
+   "roi": -0.131
   },
   {
    "league": "Austria Bundesliga",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 219,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 218,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 219,
   "won": 123,
-  "lost": 91,
+  "lost": 92,
   "void": 4,
-  "win_rate": 0.5748,
-  "staked": 2180.0,
+  "win_rate": 0.5721,
+  "staked": 2190.0,
   "returned": 2118.5,
-  "pnl": -61.5,
-  "roi": -0.0282
+  "pnl": -71.5,
+  "roi": -0.0327
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T10:40:42Z",
+ "updatedAt": "2026-12-30T11:20:42Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -709,11 +709,11 @@
    "price": 0.48,
    "odds": 2.083,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "lost",
+   "payout": 0.0,
+   "pnl": -10.0,
    "locked_at": "2026-12-30T08:10:23Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=0"
   },
   {
    "id": 1114,
