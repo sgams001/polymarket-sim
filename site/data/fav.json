@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 228,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 229,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 228,
   "won": 131,
   "lost": 93,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T22:35:19Z",
+ "updatedAt": "2026-12-31T07:31:47Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1159,
+   "kickoff": "2026-12-31T08:00:00Z",
+   "home": "中央海岸水手",
+   "away": "墨尔本城",
+   "side": "A",
+   "team": "墨尔本城",
+   "price": 0.59,
+   "odds": 1.695,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2026-12-31T07:31:41Z",
+   "note": null
+  },
   {
    "id": 1156,
    "kickoff": "2026-12-30T20:15:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 16.3934,
    "pnl": 6.3934,
    "locked_at": "2026-12-27T17:00:08Z",
-   "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1067,
-   "kickoff": "2026-12-27T16:30:00Z",
-   "home": "曼联",
-   "away": "诺丁汉森林",
-   "side": "H",
-   "team": "曼联",
-   "price": 0.5,
-   "odds": 2.0,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 20.0,
-   "pnl": 10.0,
-   "locked_at": "2026-12-27T16:00:17Z",
    "note": "PM结算 YES=1"
   }
  ]
