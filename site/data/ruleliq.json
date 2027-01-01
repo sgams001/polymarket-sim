@@ -1,6 +1,6 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-01T14:31:37Z",
+ "updatedAt": "2027-01-01T17:01:31Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
@@ -50,7 +50,7 @@
    "locked_at": "2027-01-01T14:31:19Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.75 p3.5=0.54 diff=0.210 spread=0.01 liq=78071 lg=EFL Championship"
+   "note": "等待赛果"
   },
   {
    "id": 1138,
