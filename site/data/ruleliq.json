@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2026-12-30T21:45:17Z",
+ "updatedAt": "2027-01-01T14:31:37Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 91,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 92,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 91,
    "won": 67,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 91,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 92,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 91,
   "won": 67,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0393
  },
  "recent": [
+  {
+   "id": 1162,
+   "kickoff": "2027-01-01T15:00:00Z",
+   "home": "南安普顿",
+   "away": "卡迪夫城",
+   "league": "EFL Championship",
+   "line": "2.5",
+   "price": 0.75,
+   "odds": 1.333,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-01T14:31:19Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.75 p3.5=0.54 diff=0.210 spread=0.01 liq=78071 lg=EFL Championship"
+  },
   {
    "id": 1138,
    "kickoff": "2026-12-30T19:45:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=0"
-  },
-  {
-   "id": 875,
-   "kickoff": "2026-12-20T12:00:00Z",
-   "home": "查尔顿竞技",
-   "away": "阿森纳女子",
-   "league": "Women's Super League",
-   "line": "2.5",
-   "price": 0.8,
-   "odds": 1.25,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 12.5,
-   "pnl": 2.5,
-   "locked_at": "2026-12-20T11:30:27Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=1"
   }
  ]
 }
