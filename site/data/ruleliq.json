@@ -1,37 +1,37 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-01T17:01:31Z",
+ "updatedAt": "2027-01-01T17:21:29Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
    "bets": 92,
-   "pending": 1,
-   "pending_stake": 10.0,
-   "settled": 91,
-   "won": 67,
+   "pending": 0,
+   "pending_stake": 0,
+   "settled": 92,
+   "won": 68,
    "lost": 24,
    "void": 0,
-   "win_rate": 0.7363,
-   "staked": 910.0,
-   "returned": 874.25,
-   "pnl": -35.75,
-   "roi": -0.0393
+   "win_rate": 0.7391,
+   "staked": 920.0,
+   "returned": 887.59,
+   "pnl": -32.41,
+   "roi": -0.0352
   }
  },
  "total": {
   "bets": 92,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 91,
-  "won": 67,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 92,
+  "won": 68,
   "lost": 24,
   "void": 0,
-  "win_rate": 0.7363,
-  "staked": 910.0,
-  "returned": 874.25,
-  "pnl": -35.75,
-  "roi": -0.0393
+  "win_rate": 0.7391,
+  "staked": 920.0,
+  "returned": 887.59,
+  "pnl": -32.41,
+  "roi": -0.0352
  },
  "recent": [
   {
@@ -44,13 +44,13 @@
    "price": 0.75,
    "odds": 1.333,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 13.3333,
+   "pnl": 3.3333,
    "locked_at": "2027-01-01T14:31:19Z",
    "score": null,
    "goals": null,
-   "note": "等待赛果"
+   "note": "PM结算 Over=1"
   },
   {
    "id": 1138,
