@@ -85,9 +85,9 @@
   }
  ],
  "total": {
-  "bets": 4,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 5,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 4,
   "won": 4,
   "lost": 0,
@@ -101,7 +101,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-30T22:25:17Z",
+ "updatedAt": "2027-01-02T08:11:53Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -114,6 +114,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1169,
+   "kickoff": "2027-01-02T08:40:00Z",
+   "home": "悉尼",
+   "away": "布里斯班狮吼",
+   "side": "H",
+   "team": "悉尼",
+   "price": 0.63,
+   "odds": 1.587,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T08:11:46Z",
+   "note": null
+  },
   {
    "id": 1143,
    "kickoff": "2026-12-30T19:45:00Z",

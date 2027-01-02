@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 229,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 230,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 229,
   "won": 132,
   "lost": 93,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2026-12-31T10:41:44Z",
+ "updatedAt": "2027-01-02T08:11:53Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1168,
+   "kickoff": "2027-01-02T08:40:00Z",
+   "home": "悉尼",
+   "away": "布里斯班狮吼",
+   "side": "H",
+   "team": "悉尼",
+   "price": 0.63,
+   "odds": 1.587,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T08:11:46Z",
+   "note": null
+  },
   {
    "id": 1159,
    "kickoff": "2026-12-31T08:00:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": -10.0,
    "locked_at": "2026-12-27T18:30:17Z",
    "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1069,
-   "kickoff": "2026-12-27T17:30:00Z",
-   "home": "皇家根特体育俱乐部",
-   "away": "皇家安特卫普",
-   "side": "H",
-   "team": "皇家根特体育俱乐部",
-   "price": 0.61,
-   "odds": 1.639,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 16.3934,
-   "pnl": 6.3934,
-   "locked_at": "2026-12-27T17:00:08Z",
-   "note": "PM结算 YES=1"
   }
  ]
 }
