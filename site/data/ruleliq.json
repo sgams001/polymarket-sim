@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-01T17:21:29Z",
+ "updatedAt": "2027-01-02T03:31:53Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 92,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 93,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 92,
    "won": 68,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 92,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 93,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 92,
   "won": 68,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0352
  },
  "recent": [
+  {
+   "id": 1165,
+   "kickoff": "2027-01-02T04:00:00Z",
+   "home": "惠灵顿凤凰",
+   "away": "纽卡斯尔联喷气机",
+   "league": "Australian A-League",
+   "line": "2.5",
+   "price": 0.73,
+   "odds": 1.37,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T03:31:46Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.73 p3.5=0.51 diff=0.220 spread=0.01 liq=50716 lg=Australian A-League"
+  },
   {
    "id": 1162,
    "kickoff": "2027-01-01T15:00:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=1"
-  },
-  {
-   "id": 876,
-   "kickoff": "2026-12-20T12:00:00Z",
-   "home": "拉查布里",
-   "away": "北大年",
-   "league": "Thai League 1",
-   "line": "2.5",
-   "price": 0.73,
-   "odds": 1.37,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-20T11:30:27Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=0"
   }
  ]
 }
