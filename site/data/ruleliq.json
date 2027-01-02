@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-02T06:01:50Z",
+ "updatedAt": "2027-01-02T13:02:04Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 93,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 94,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 93,
    "won": 69,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 93,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 94,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 93,
   "won": 69,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0309
  },
  "recent": [
+  {
+   "id": 1189,
+   "kickoff": "2027-01-02T13:30:00Z",
+   "home": "斯佩齐亚",
+   "away": "格罗瑟托",
+   "league": "Serie C",
+   "line": "2.5",
+   "price": 0.71,
+   "odds": 1.408,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T13:01:54Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.71 p3.5=0.50 diff=0.210 spread=0.01 liq=20260 lg=Serie C"
+  },
   {
    "id": 1165,
    "kickoff": "2027-01-02T04:00:00Z",
@@ -375,24 +393,6 @@
    "score": "1-2",
    "goals": 3,
    "note": "赛果 1-2，总进球 3"
-  },
-  {
-   "id": 884,
-   "kickoff": "2026-12-20T13:00:00Z",
-   "home": "瓦杜兹",
-   "away": "卢加诺",
-   "league": "Switzerland Super League",
-   "line": "2.5",
-   "price": 0.74,
-   "odds": 1.351,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 13.5135,
-   "pnl": 3.5135,
-   "locked_at": "2026-12-20T12:30:31Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=1"
   }
  ]
 }
