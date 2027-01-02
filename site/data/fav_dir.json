@@ -130,9 +130,9 @@
   }
  ],
  "total": {
-  "bets": 8,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 11,
+  "pending": 3,
+  "pending_stake": 30.0,
   "settled": 8,
   "won": 5,
   "lost": 3,
@@ -146,7 +146,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T17:40:09Z",
+ "updatedAt": "2027-01-02T19:30:16Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -159,6 +159,54 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1250,
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "洛里昂",
+   "away": "欧塞尔",
+   "side": "H",
+   "team": "洛里昂",
+   "price": 0.6,
+   "odds": 1.667,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T19:30:03Z",
+   "note": null
+  },
+  {
+   "id": 1247,
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "图卢兹",
+   "away": "昂热体育俱乐部",
+   "side": "H",
+   "team": "图卢兹",
+   "price": 0.62,
+   "odds": 1.613,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T19:30:03Z",
+   "note": null
+  },
+  {
+   "id": 1244,
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "西班牙人",
+   "away": "巴塞罗那",
+   "side": "A",
+   "team": "巴塞罗那",
+   "price": 0.84,
+   "odds": 1.19,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T19:30:03Z",
+   "note": null
+  },
   {
    "id": 1201,
    "kickoff": "2027-01-02T15:00:00Z",

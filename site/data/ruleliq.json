@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-02T19:00:07Z",
+ "updatedAt": "2027-01-02T19:30:16Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 97,
-   "pending": 0,
-   "pending_stake": 0,
+   "bets": 98,
+   "pending": 1,
+   "pending_stake": 10.0,
    "settled": 97,
    "won": 73,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 97,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 98,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 97,
   "won": 73,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0155
  },
  "recent": [
+  {
+   "id": 1242,
+   "kickoff": "2027-01-02T20:00:00Z",
+   "home": "西班牙人",
+   "away": "巴塞罗那",
+   "league": "La Liga",
+   "line": "2.5",
+   "price": 0.8,
+   "odds": 1.25,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T19:30:03Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.80 p3.5=0.60 diff=0.200 spread=0.01 liq=383799 lg=La Liga"
+  },
   {
    "id": 1228,
    "kickoff": "2027-01-02T17:00:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=0"
-  },
-  {
-   "id": 928,
-   "kickoff": "2026-12-20T16:00:00Z",
-   "home": "贝西克塔斯体育俱乐部",
-   "away": "里泽体育",
-   "league": "Super Lig",
-   "line": "2.5",
-   "price": 0.72,
-   "odds": 1.389,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 13.8889,
-   "pnl": 3.8889,
-   "locked_at": "2026-12-20T15:30:27Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=1"
   }
  ]
 }
