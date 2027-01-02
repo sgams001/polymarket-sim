@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 240,
-  "pending": 9,
-  "pending_stake": 90.0,
+  "bets": 241,
+  "pending": 10,
+  "pending_stake": 100.0,
   "settled": 231,
   "won": 133,
   "lost": 94,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T14:30:35Z",
+ "updatedAt": "2027-01-02T14:46:15Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1225,
+   "kickoff": "2027-01-02T15:15:00Z",
+   "home": "赫罗纳",
+   "away": "萨瓦德尔",
+   "side": "H",
+   "team": "赫罗纳",
+   "price": 0.48,
+   "odds": 2.083,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T14:46:03Z",
+   "note": null
+  },
   {
    "id": 1204,
    "kickoff": "2027-01-02T15:00:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 0.0,
    "pnl": -10.0,
    "locked_at": "2026-12-29T19:45:59Z",
-   "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1093,
-   "kickoff": "2026-12-29T19:45:00Z",
-   "home": "沃特福德",
-   "away": "狼队",
-   "side": "A",
-   "team": "狼队",
-   "price": 0.57,
-   "odds": 1.754,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-29T19:15:59Z",
    "note": "PM结算 YES=0"
   }
  ]
