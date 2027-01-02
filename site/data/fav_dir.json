@@ -14,15 +14,15 @@
   },
   {
    "band": "0.60–0.65",
-   "implied": 0.64,
-   "actual": 1.0,
-   "edge": 0.36,
-   "settled": 1,
+   "implied": 0.635,
+   "actual": 0.5,
+   "edge": -0.135,
+   "settled": 2,
    "won": 1,
-   "lost": 0,
-   "staked": 10.0,
-   "pnl": 5.62,
-   "roi": 0.5625
+   "lost": 1,
+   "staked": 20.0,
+   "pnl": -4.38,
+   "roi": -0.2188
   },
   {
    "band": "0.65–0.70",
@@ -38,6 +38,21 @@
   }
  ],
  "leagues": [
+  {
+   "league": "Australian A-League",
+   "bets": 1,
+   "pending": 0,
+   "pending_stake": 0,
+   "settled": 1,
+   "won": 0,
+   "lost": 1,
+   "void": 0,
+   "win_rate": 0.0,
+   "staked": 10.0,
+   "returned": 0.0,
+   "pnl": -10.0,
+   "roi": -1.0
+  },
   {
    "league": "EFL Championship",
    "bets": 1,
@@ -86,22 +101,22 @@
  ],
  "total": {
   "bets": 5,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 4,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 5,
   "won": 4,
-  "lost": 0,
+  "lost": 1,
   "void": 0,
-  "win_rate": 1.0,
-  "staked": 40.0,
+  "win_rate": 0.8,
+  "staked": 50.0,
   "returned": 65.91,
-  "pnl": 25.91,
-  "roi": 0.6477
+  "pnl": 15.91,
+  "roi": 0.3181
  },
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T10:41:55Z",
+ "updatedAt": "2027-01-02T11:22:00Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -124,11 +139,11 @@
    "price": 0.63,
    "odds": 1.587,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "lost",
+   "payout": 0.0,
+   "pnl": -10.0,
    "locked_at": "2027-01-02T08:11:46Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=0"
   },
   {
    "id": 1143,
