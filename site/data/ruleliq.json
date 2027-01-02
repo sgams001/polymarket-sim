@@ -1,37 +1,37 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-02T03:31:53Z",
+ "updatedAt": "2027-01-02T06:01:50Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
    "bets": 93,
-   "pending": 1,
-   "pending_stake": 10.0,
-   "settled": 92,
-   "won": 68,
+   "pending": 0,
+   "pending_stake": 0,
+   "settled": 93,
+   "won": 69,
    "lost": 24,
    "void": 0,
-   "win_rate": 0.7391,
-   "staked": 920.0,
-   "returned": 887.59,
-   "pnl": -32.41,
-   "roi": -0.0352
+   "win_rate": 0.7419,
+   "staked": 930.0,
+   "returned": 901.28,
+   "pnl": -28.72,
+   "roi": -0.0309
   }
  },
  "total": {
   "bets": 93,
-  "pending": 1,
-  "pending_stake": 10.0,
-  "settled": 92,
-  "won": 68,
+  "pending": 0,
+  "pending_stake": 0,
+  "settled": 93,
+  "won": 69,
   "lost": 24,
   "void": 0,
-  "win_rate": 0.7391,
-  "staked": 920.0,
-  "returned": 887.59,
-  "pnl": -32.41,
-  "roi": -0.0352
+  "win_rate": 0.7419,
+  "staked": 930.0,
+  "returned": 901.28,
+  "pnl": -28.72,
+  "roi": -0.0309
  },
  "recent": [
   {
@@ -44,13 +44,13 @@
    "price": 0.73,
    "odds": 1.37,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 13.6986,
+   "pnl": 3.6986,
    "locked_at": "2027-01-02T03:31:46Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.73 p3.5=0.51 diff=0.220 spread=0.01 liq=50716 lg=Australian A-League"
+   "note": "PM结算 Over=1"
   },
   {
    "id": 1162,
