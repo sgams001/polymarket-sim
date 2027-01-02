@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 230,
-  "pending": 0,
-  "pending_stake": 0,
+  "bets": 231,
+  "pending": 1,
+  "pending_stake": 10.0,
   "settled": 230,
   "won": 132,
   "lost": 94,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T11:22:00Z",
+ "updatedAt": "2027-01-02T12:02:00Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1174,
+   "kickoff": "2027-01-02T12:30:00Z",
+   "home": "布莱顿",
+   "away": "曼联",
+   "side": "H",
+   "team": "布莱顿",
+   "price": 0.57,
+   "odds": 1.754,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T12:01:54Z",
+   "note": null
+  },
   {
    "id": 1168,
    "kickoff": "2027-01-02T08:40:00Z",
@@ -1081,22 +1097,6 @@
    "payout": 0.0,
    "pnl": -10.0,
    "locked_at": "2026-12-28T07:30:43Z",
-   "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1071,
-   "kickoff": "2026-12-27T19:00:00Z",
-   "home": "水晶宫",
-   "away": "阿森纳",
-   "side": "A",
-   "team": "阿森纳",
-   "price": 0.68,
-   "odds": 1.471,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-27T18:30:17Z",
    "note": "PM结算 YES=0"
   }
  ]
