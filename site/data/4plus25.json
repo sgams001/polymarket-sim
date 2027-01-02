@@ -1,37 +1,37 @@
 {
  "model": "4plus25",
- "updatedAt": "2027-01-02T16:34:08Z",
+ "updatedAt": "2027-01-02T17:00:12Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
    "bets": 7,
-   "pending": 2,
-   "pending_stake": 20.0,
-   "settled": 5,
-   "won": 4,
+   "pending": 1,
+   "pending_stake": 10.0,
+   "settled": 6,
+   "won": 5,
    "lost": 1,
    "void": 0,
-   "win_rate": 0.8,
-   "staked": 50.0,
-   "returned": 53.85,
-   "pnl": 3.85,
-   "roi": 0.077
+   "win_rate": 0.8333,
+   "staked": 60.0,
+   "returned": 67.01,
+   "pnl": 7.01,
+   "roi": 0.1168
   }
  },
  "total": {
   "bets": 7,
-  "pending": 2,
-  "pending_stake": 20.0,
-  "settled": 5,
-  "won": 4,
+  "pending": 1,
+  "pending_stake": 10.0,
+  "settled": 6,
+  "won": 5,
   "lost": 1,
   "void": 0,
-  "win_rate": 0.8,
-  "staked": 50.0,
-  "returned": 53.85,
-  "pnl": 3.85,
-  "roi": 0.077
+  "win_rate": 0.8333,
+  "staked": 60.0,
+  "returned": 67.01,
+  "pnl": 7.01,
+  "roi": 0.1168
  },
  "recent": [
   {
@@ -62,13 +62,13 @@
    "price": 0.76,
    "odds": 1.316,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 13.1579,
+   "pnl": 3.1579,
    "locked_at": "2027-01-02T14:30:03Z",
-   "score": null,
-   "goals": null,
-   "note": null
+   "score": "2-1",
+   "goals": 3,
+   "note": "赛果 2-1，总进球 3"
   },
   {
    "id": 1010,

@@ -1,6 +1,6 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-02T16:30:10Z",
+ "updatedAt": "2027-01-02T17:00:12Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
@@ -68,7 +68,7 @@
    "locked_at": "2027-01-02T14:30:03Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.71 p3.5=0.50 diff=0.210 spread=0.01 liq=15380 lg=National League"
+   "note": "等待赛果"
   },
   {
    "id": 1196,
@@ -86,7 +86,7 @@
    "locked_at": "2027-01-02T14:30:03Z",
    "score": null,
    "goals": null,
-   "note": "p2.5=0.76 p3.5=0.56 diff=0.200 spread=0.01 liq=522010 lg=Premier League"
+   "note": "等待赛果"
   },
   {
    "id": 1189,
