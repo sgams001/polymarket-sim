@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 242,
-  "pending": 5,
-  "pending_stake": 50.0,
+  "bets": 243,
+  "pending": 6,
+  "pending_stake": 60.0,
   "settled": 237,
   "won": 136,
   "lost": 97,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T17:20:11Z",
+ "updatedAt": "2027-01-02T17:30:12Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1235,
+   "kickoff": "2027-01-02T18:00:00Z",
+   "home": "蒙彼利埃",
+   "away": "甘冈",
+   "side": "H",
+   "team": "蒙彼利埃",
+   "price": 0.49,
+   "odds": 2.041,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T17:30:03Z",
+   "note": null
+  },
   {
    "id": 1229,
    "kickoff": "2027-01-02T17:00:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": -10.0,
    "locked_at": "2026-12-30T08:10:23Z",
    "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1114,
-   "kickoff": "2026-12-29T20:45:00Z",
-   "home": "里斯本本菲卡体育俱乐部",
-   "away": "葡萄牙体育",
-   "side": "H",
-   "team": "里斯本本菲卡体育俱乐部",
-   "price": 0.59,
-   "odds": 1.695,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 16.9492,
-   "pnl": 6.9492,
-   "locked_at": "2026-12-29T20:15:59Z",
-   "note": "PM结算 YES=1"
   }
  ]
 }
