@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 241,
-  "pending": 7,
-  "pending_stake": 70.0,
+  "bets": 242,
+  "pending": 8,
+  "pending_stake": 80.0,
   "settled": 234,
   "won": 134,
   "lost": 96,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T16:20:09Z",
+ "updatedAt": "2027-01-02T16:30:10Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1229,
+   "kickoff": "2027-01-02T17:00:00Z",
+   "home": "罗马",
+   "away": "弗罗西诺内",
+   "side": "H",
+   "team": "罗马",
+   "price": 0.7,
+   "odds": 1.429,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T16:30:03Z",
+   "note": null
+  },
   {
    "id": 1225,
    "kickoff": "2027-01-02T15:15:00Z",
@@ -1082,22 +1098,6 @@
    "pnl": 6.9492,
    "locked_at": "2026-12-29T20:15:59Z",
    "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1111,
-   "kickoff": "2026-12-29T20:15:00Z",
-   "home": "埃弗顿",
-   "away": "曼城",
-   "side": "A",
-   "team": "曼城",
-   "price": 0.63,
-   "odds": 1.587,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-29T19:45:59Z",
-   "note": "PM结算 YES=0"
   }
  ]
 }

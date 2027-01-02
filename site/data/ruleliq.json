@@ -1,13 +1,13 @@
 {
  "model": "ruleliq",
- "updatedAt": "2027-01-02T15:30:09Z",
+ "updatedAt": "2027-01-02T16:30:10Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 96,
-   "pending": 2,
-   "pending_stake": 20.0,
+   "bets": 97,
+   "pending": 3,
+   "pending_stake": 30.0,
    "settled": 94,
    "won": 70,
    "lost": 24,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 96,
-  "pending": 2,
-  "pending_stake": 20.0,
+  "bets": 97,
+  "pending": 3,
+  "pending_stake": 30.0,
   "settled": 94,
   "won": 70,
   "lost": 24,
@@ -34,6 +34,24 @@
   "roi": -0.0262
  },
  "recent": [
+  {
+   "id": 1228,
+   "kickoff": "2027-01-02T17:00:00Z",
+   "home": "罗马",
+   "away": "弗罗西诺内",
+   "league": "Serie A",
+   "line": "2.5",
+   "price": 0.81,
+   "odds": 1.235,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T16:30:03Z",
+   "score": null,
+   "goals": null,
+   "note": "p2.5=0.81 p3.5=0.63 diff=0.180 spread=0.01 liq=138576 lg=Serie A"
+  },
   {
    "id": 1197,
    "kickoff": "2027-01-02T15:00:00Z",
@@ -375,24 +393,6 @@
    "score": null,
    "goals": null,
    "note": "PM结算 Over=1"
-  },
-  {
-   "id": 918,
-   "kickoff": "2026-12-20T15:30:00Z",
-   "home": "图恩",
-   "away": "锡永",
-   "league": "Switzerland Super League",
-   "line": "2.5",
-   "price": 0.76,
-   "odds": 1.316,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-20T15:00:23Z",
-   "score": null,
-   "goals": null,
-   "note": "PM结算 Over=0"
   }
  ]
 }
