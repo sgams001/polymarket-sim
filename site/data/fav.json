@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 249,
-  "pending": 7,
-  "pending_stake": 70.0,
+  "bets": 250,
+  "pending": 8,
+  "pending_stake": 80.0,
   "settled": 242,
   "won": 139,
   "lost": 99,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T19:30:16Z",
+ "updatedAt": "2027-01-02T20:00:18Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1271,
+   "kickoff": "2027-01-02T20:30:00Z",
+   "home": "葡萄牙体育",
+   "away": "圣克拉拉",
+   "side": "H",
+   "team": "葡萄牙体育",
+   "price": 0.73,
+   "odds": 1.37,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T20:00:13Z",
+   "note": null
+  },
   {
    "id": 1249,
    "kickoff": "2027-01-02T20:00:00Z",
@@ -809,7 +825,7 @@
    "payout": null,
    "pnl": null,
    "locked_at": "2027-01-02T17:30:03Z",
-   "note": null
+   "note": "等待赛果"
   },
   {
    "id": 1229,
@@ -1082,22 +1098,6 @@
    "pnl": -10.0,
    "locked_at": "2026-12-30T19:15:02Z",
    "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1139,
-   "kickoff": "2026-12-30T19:45:00Z",
-   "home": "邓迪联队",
-   "away": "凯尔特人",
-   "side": "A",
-   "team": "凯尔特人",
-   "price": 0.66,
-   "odds": 1.515,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 15.1515,
-   "pnl": 5.1515,
-   "locked_at": "2026-12-30T19:15:02Z",
-   "note": "PM结算 YES=1"
   }
  ]
 }
