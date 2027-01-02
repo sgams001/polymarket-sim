@@ -5,12 +5,12 @@
    "implied": 0.57,
    "actual": 1.0,
    "edge": 0.43,
-   "settled": 2,
-   "won": 2,
+   "settled": 3,
+   "won": 3,
    "lost": 0,
-   "staked": 20.0,
-   "pnl": 15.13,
-   "roi": 0.7566
+   "staked": 30.0,
+   "pnl": 22.67,
+   "roi": 0.7558
   },
   {
    "band": "0.60–0.65",
@@ -69,6 +69,21 @@
    "roi": 0.5625
   },
   {
+   "league": "Premier League",
+   "bets": 1,
+   "pending": 0,
+   "pending_stake": 0,
+   "settled": 1,
+   "won": 1,
+   "lost": 0,
+   "void": 0,
+   "win_rate": 1.0,
+   "staked": 10.0,
+   "returned": 17.54,
+   "pnl": 7.54,
+   "roi": 0.7544
+  },
+  {
    "league": "Primeira Liga",
    "bets": 1,
    "pending": 0,
@@ -100,23 +115,23 @@
   }
  ],
  "total": {
-  "bets": 7,
+  "bets": 8,
   "pending": 2,
   "pending_stake": 20.0,
-  "settled": 5,
-  "won": 4,
+  "settled": 6,
+  "won": 5,
   "lost": 1,
   "void": 0,
-  "win_rate": 0.8,
-  "staked": 50.0,
-  "returned": 65.91,
-  "pnl": 15.91,
-  "roi": 0.3181
+  "win_rate": 0.8333,
+  "staked": 60.0,
+  "returned": 83.45,
+  "pnl": 23.45,
+  "roi": 0.3909
  },
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T12:32:02Z",
+ "updatedAt": "2027-01-02T14:30:35Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -129,6 +144,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1201,
+   "kickoff": "2027-01-02T15:00:00Z",
+   "home": "布伦特福德",
+   "away": "水晶宫",
+   "side": "H",
+   "team": "布伦特福德",
+   "price": 0.64,
+   "odds": 1.562,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T14:30:03Z",
+   "note": null
+  },
   {
    "id": 1182,
    "kickoff": "2027-01-02T13:00:00Z",
@@ -155,11 +186,11 @@
    "price": 0.57,
    "odds": 1.754,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 17.5439,
+   "pnl": 7.5439,
    "locked_at": "2027-01-02T12:01:54Z",
-   "note": null
+   "note": "赛果 4-2，主胜"
   },
   {
    "id": 1169,
