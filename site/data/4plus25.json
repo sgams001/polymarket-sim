@@ -1,13 +1,13 @@
 {
  "model": "4plus25",
- "updatedAt": "2027-01-02T14:30:35Z",
+ "updatedAt": "2027-01-02T16:34:08Z",
  "stake": 10.0,
  "lockMinutes": 30,
  "lines": {
   "2.5": {
-   "bets": 6,
-   "pending": 1,
-   "pending_stake": 10.0,
+   "bets": 7,
+   "pending": 2,
+   "pending_stake": 20.0,
    "settled": 5,
    "won": 4,
    "lost": 1,
@@ -20,9 +20,9 @@
   }
  },
  "total": {
-  "bets": 6,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 7,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 5,
   "won": 4,
   "lost": 1,
@@ -34,6 +34,24 @@
   "roi": 0.077
  },
  "recent": [
+  {
+   "id": 1232,
+   "kickoff": "2027-01-02T17:00:00Z",
+   "home": "罗马",
+   "away": "弗洛西诺",
+   "league": "意甲",
+   "line": "2.5",
+   "price": 0.8,
+   "odds": 1.25,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T16:34:03Z",
+   "score": null,
+   "goals": null,
+   "note": null
+  },
   {
    "id": 1195,
    "kickoff": "2027-01-02T15:00:00Z",
