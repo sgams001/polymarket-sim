@@ -101,7 +101,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T08:11:53Z",
+ "updatedAt": "2027-01-02T10:41:55Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -128,7 +128,7 @@
    "payout": null,
    "pnl": null,
    "locked_at": "2027-01-02T08:11:46Z",
-   "note": null
+   "note": "等待赛果"
   },
   {
    "id": 1143,
