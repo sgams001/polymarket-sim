@@ -50,15 +50,15 @@
   },
   {
    "band": "0.65–0.70",
-   "implied": 0.6697,
-   "actual": 0.6061,
-   "edge": -0.0636,
-   "settled": 33,
-   "won": 20,
+   "implied": 0.6706,
+   "actual": 0.6176,
+   "edge": -0.053,
+   "settled": 34,
+   "won": 21,
    "lost": 13,
-   "staked": 330.0,
-   "pnl": -30.22,
-   "roi": -0.0916
+   "staked": 340.0,
+   "pnl": -25.94,
+   "roi": -0.0763
   },
   {
    "band": "0.70–0.75",
@@ -580,18 +580,18 @@
   },
   {
    "league": "Serie A",
-   "bets": 10,
+   "bets": 11,
    "pending": 0,
    "pending_stake": 0,
-   "settled": 10,
-   "won": 5,
+   "settled": 11,
+   "won": 6,
    "lost": 5,
    "void": 0,
-   "win_rate": 0.5,
-   "staked": 100.0,
-   "returned": 86.8,
-   "pnl": -13.2,
-   "roi": -0.132
+   "win_rate": 0.5455,
+   "staked": 110.0,
+   "returned": 101.09,
+   "pnl": -8.91,
+   "roi": -0.081
   },
   {
    "league": "Serie B",
@@ -671,22 +671,22 @@
  ],
  "total": {
   "bets": 244,
-  "pending": 3,
-  "pending_stake": 30.0,
-  "settled": 241,
-  "won": 138,
+  "pending": 2,
+  "pending_stake": 20.0,
+  "settled": 242,
+  "won": 139,
   "lost": 99,
   "void": 4,
-  "win_rate": 0.5823,
-  "staked": 2410.0,
-  "returned": 2374.16,
-  "pnl": -35.84,
-  "roi": -0.0149
+  "win_rate": 0.584,
+  "staked": 2420.0,
+  "returned": 2388.45,
+  "pnl": -31.55,
+  "roi": -0.013
  },
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T19:16:09Z",
+ "updatedAt": "2027-01-02T19:20:11Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -741,11 +741,11 @@
    "price": 0.7,
    "odds": 1.429,
    "stake": 10.0,
-   "status": "pending",
-   "payout": null,
-   "pnl": null,
+   "status": "won",
+   "payout": 14.2857,
+   "pnl": 4.2857,
    "locked_at": "2027-01-02T16:30:03Z",
-   "note": "等待赛果"
+   "note": "PM结算 YES=1"
   },
   {
    "id": 1225,
