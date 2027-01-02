@@ -100,9 +100,9 @@
   }
  ],
  "total": {
-  "bets": 6,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 7,
+  "pending": 2,
+  "pending_stake": 20.0,
   "settled": 5,
   "won": 4,
   "lost": 1,
@@ -116,7 +116,7 @@
  "model": "fav_dir",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T12:02:00Z",
+ "updatedAt": "2027-01-02T12:32:02Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -129,6 +129,22 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1182,
+   "kickoff": "2027-01-02T13:00:00Z",
+   "home": "埃瓦尔体育协会",
+   "away": "皇家社会B队",
+   "side": "H",
+   "team": "埃瓦尔体育协会",
+   "price": 0.58,
+   "odds": 1.724,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T12:31:54Z",
+   "note": null
+  },
   {
    "id": 1175,
    "kickoff": "2027-01-02T12:30:00Z",

@@ -670,9 +670,9 @@
   }
  ],
  "total": {
-  "bets": 231,
-  "pending": 1,
-  "pending_stake": 10.0,
+  "bets": 233,
+  "pending": 3,
+  "pending_stake": 30.0,
   "settled": 230,
   "won": 132,
   "lost": 94,
@@ -686,7 +686,7 @@
  "model": "fav",
  "stake": 10.0,
  "lockMinutes": 30,
- "updatedAt": "2027-01-02T12:02:00Z",
+ "updatedAt": "2027-01-02T12:32:02Z",
  "filters": {
   "leagues": [
    "Premier League",
@@ -699,6 +699,38 @@
   "max": 0.85
  },
  "recent": [
+  {
+   "id": 1181,
+   "kickoff": "2027-01-02T13:00:00Z",
+   "home": "埃瓦尔体育协会",
+   "away": "皇家社会B队",
+   "side": "H",
+   "team": "埃瓦尔体育协会",
+   "price": 0.58,
+   "odds": 1.724,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T12:31:54Z",
+   "note": null
+  },
+  {
+   "id": 1180,
+   "kickoff": "2027-01-02T13:00:00Z",
+   "home": "马德里巴列卡诺",
+   "away": "马德里竞技俱乐部",
+   "side": "A",
+   "team": "马德里竞技俱乐部",
+   "price": 0.59,
+   "odds": 1.695,
+   "stake": 10.0,
+   "status": "pending",
+   "payout": null,
+   "pnl": null,
+   "locked_at": "2027-01-02T12:31:54Z",
+   "note": null
+  },
   {
    "id": 1174,
    "kickoff": "2027-01-02T12:30:00Z",
@@ -1065,38 +1097,6 @@
    "payout": 0.0,
    "pnl": -10.0,
    "locked_at": "2026-12-29T17:31:59Z",
-   "note": "PM结算 YES=0"
-  },
-  {
-   "id": 1078,
-   "kickoff": "2026-12-28T18:00:00Z",
-   "home": "马里迪莫",
-   "away": "布拉加体育俱乐部",
-   "side": "A",
-   "team": "布拉加体育俱乐部",
-   "price": 0.6,
-   "odds": 1.667,
-   "stake": 10.0,
-   "status": "won",
-   "payout": 16.6667,
-   "pnl": 6.6667,
-   "locked_at": "2026-12-28T17:31:11Z",
-   "note": "PM结算 YES=1"
-  },
-  {
-   "id": 1072,
-   "kickoff": "2026-12-28T08:00:00Z",
-   "home": "悉尼",
-   "away": "麦克阿瑟",
-   "side": "H",
-   "team": "悉尼",
-   "price": 0.52,
-   "odds": 1.923,
-   "stake": 10.0,
-   "status": "lost",
-   "payout": 0.0,
-   "pnl": -10.0,
-   "locked_at": "2026-12-28T07:30:43Z",
    "note": "PM结算 YES=0"
   }
  ]
